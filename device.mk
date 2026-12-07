@@ -38,6 +38,9 @@ PRODUCT_PACKAGES += \
     init.a53x.rc \
     init.a53x.unify.rc
 
+# Installer
+TARGET_ANDROID_INFO_EXTRA_FILE := device/samsung/a53x/configs/installer/android-info-extra.txt
+
 # NFC
 PRODUCT_PACKAGES += android.hardware.nfc@1.2-service.samsung
 
