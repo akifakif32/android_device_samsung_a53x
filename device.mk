@@ -30,6 +30,9 @@ PRODUCT_PACKAGES += mixer_paths.xml
 
 $(call soong_config_set,samsungAudioVars,soundbooster_dsp_library,//vendor/samsung/a53x:lib_SoundBooster_ver1100)
 
+# Fingerprint - Init
+PRODUCT_PACKAGES += init.s5e8825.udfps.rc
+
 # Fingerprint - Sensor
 PRODUCT_PACKAGES += sensors.samsung
 
