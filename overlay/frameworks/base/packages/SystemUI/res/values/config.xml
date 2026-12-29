@@ -19,7 +19,7 @@
     <color name="config_udfpsColor">#00ff50</color>
     <bool name="config_udfpsFrameworkDimming" translatable="false">true</bool>
     <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
-          <item>0,247</item>
+          <item>0,238</item>
           <item>7,222</item>
           <item>22,216</item>
           <item>27,209</item>
